@@ -1,32 +1,33 @@
 ---
 layout: page
-title: About the Purelog Theme
+title: About
 permalink: /about/
 ---
 
-**Purelog** is a responsive, sidebar theme for the popular JAMstack generator Jekyll that only uses the minimal [**Pure.css** framework](https://github.com/pure-css/pure) (hence the name!), while still following the best practices possible for accessibility and search-engine optimization.
+Chào mừng bạn đến với **Rimokatoji's Blog**! 👋
 
-I created this after finishing [Watery](https://github.com/brennanbrown/watery) (which this theme is built off of), as a way to add more functionality and design while still remaining as lightweight as possible.
+Mình là **Rimokatoji**, hiện là sinh viên chuyên ngành **Mạng máy tính và Truyền thông dữ liệu**.
 
-This project is aimed towards those looking for an interesting theme for Jekyll that has features that aren't found commonly elsewhere, which I'll list down below.
+### 🚀 Tại sao blog này ra đời?
+Mình mới chính thức bước chân vào con đường tìm hiểu về **Penetration Testing (Kiểm thử xâm nhập)** được khoảng 1 tháng (từ tháng 10/2025). Thế giới bảo mật quá rộng lớn và thú vị, nên mình lập ra blog này với mục đích chính là **"Learning in public"** (Học công khai).
 
-### Features
+Đây sẽ là nơi mình:
+* 📝 **Ghi chép:** Lưu lại những kiến thức mới học được để không bị quên.
+* 🐧 **Chia sẻ:** Các câu lệnh Linux, công cụ hay ho mà mình tìm thấy trong quá trình vọc vạch.
+* 🚩 **Thực chiến:** Viết Writeup cho các bài Lab/CTF dành cho người mới bắt đầu.
 
-Here are a few interesting features of this Jekyll theme:
+### 💻 Mình đang quan tâm đến:
+* **Hệ điều hành:** Linux (Ubuntu, CentOS...).
+* **Web Security:** Các lỗ hổng web cơ bản (SQLi, XSS, SSTI...).
+* **Programming:** Đang tập tành Java và Python để hỗ trợ công việc.
 
-- A fully customizable and empty `_BLANK_config.yml` to make getting up-and-running easy.
-- A speedy, on-site search function using [Simply Jekyll Search](https://github.com/christian-fei/Simple-Jekyll-Search).
-- Custom collections for different types of material (note-taking, journal writing, etc.)
-- An auto-generating archive page that displays all entries from _all_ collections.
-- Having a `_pages` collection for easier organization.
-- An author bio at the end of each post. (Located in `_inclues/author.html`)
-- Full Rouge support for syntax highlighting. (Currently using `base16.solarized.light`)
-- Auto-generated RSS feed, sitemap, accessibility features, and search-engine optimization.
+### 📢 Lời ngỏ
+Vì mình vẫn là một "Newbie" chính hiệu, nên những bài viết ở đây là góc nhìn cá nhân và chắc chắn sẽ không tránh khỏi sai sót. Rất mong nhận được sự góp ý và chỉ dẫn từ các anh chị đi trước và các bạn cùng đam mê để cùng nhau tiến bộ.
 
-You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+---
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+### 📫 Kết nối với mình
+* **Email:** lamhoang20212@gmail.com
+* **GitHub:** [hoangg2022](https://github.com/hoangg2022)
 
-[jekyll-organization]: https://github.com/jekyll
+_Cảm ơn bạn đã ghé thăm góc nhỏ của mình!_

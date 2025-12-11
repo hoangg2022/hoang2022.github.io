@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Example Note: Quick Thought
+title: "Example Note: Quick Thought"
 tags: [notes, example]
 ---
 

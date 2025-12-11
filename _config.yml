@@ -1,48 +1,29 @@
 # Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
-#
-# If you need help with YAML syntax, here are some quick references for you:
-# https://learn-the-web.algonquindesign.ca/topics/markdown-yaml-cheat-sheet/#yaml
-# https://learnxinyminutes.com/docs/yaml/
-#
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
 
-title: "Purelog: for Writers"
-email: mail@brennanbrown.ca
-description: >- # this means to ignore newlines until "baseurl:"
-  A responsive sidebar Jekyll theme using the Pure.css framework, 
-  designed for writers and bloggers of all kinds.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # set per-deploy; Netlify/GitHub Pages will inject the correct URL
-repository: brennanbrown/purelog
-twitter: brennankbrown
-github: brennanbrown
+title: "Rimokatoji's Blog"
+email: lamhoang20212@gmail.com
+description: >-
+  Góc nhỏ ghi lại những bước đi đầu tiên của mình trong thế giới Pentest. 
+  Viết chủ yếu để tự học, ghi nhớ và chia sẻ lại những kiến thức nhập môn mà mình tìm hiểu được.
+baseurl: "https://hoangg2022.github.io"
+url: "" 
+repository: hoangg2022
+twitter: 
+github: hoangg2022
 
-header_image: assets/profile.png
+# Ảnh đại diện hiển thị ở đầu trang (Sidebar)
+header_image: /assets/img/avatar.png
 
 google_analytics:
 comments: true
 disqus: purelog-jekyll
 
-author: Brennan K. Brown
+# --- PHẦN QUAN TRỌNG: THÔNG TIN TÁC GIẢ ---
+author: Rimokatoji
 author_bio: >-
-  Hey there! 😄 My name is Brennan, I'm a 29-year-old Métis web developer and 
-  content strategist from Winnipeg, Manitoba and currently reside in Calgary, 
-  Alberta. I've recently compeleted a Full Stack Developer Program at EvolveU, 
-  and I'm looking to help those that need web development work done, or 
-  searching for ideas and management for their next content project.
-author_pic: https://brennanbrown.ca/images/hero/hero-image.jpg
+  Chào bạn! Mình là Rimokatoji, sinh viên chuyên ngành Mạng máy tính & Truyền thông dữ liệu. 
+  Đây là nơi mình ghi lại hành trình tự học Pentest từ con số 0. Rất vui được kết nối với mọi người!
+author_pic: /assets/img/avatar.png
 
 markdown: kramdown
 
@@ -65,14 +46,15 @@ pagination:
   per_page: 4
   permalink: "/page/:num/"
 
+# Cấu hình mặc định cho bài viết
 defaults:
   - scope:
-      path: "" # an empty string here means all files in the project
-      type: "posts" # previously `post` in Jekyll 2.2.
+      path: "" 
+      type: "posts" 
     values:
       layout: "post"
-      author: Brennan K. Brown
-      avatar: assets/profile-sm.png
+      author: Rimokatoji            # <--- Đã sửa tên ở đây
+      avatar: /assets/images/avatar.png  # <--- Đã sửa ảnh ở đây
   - scope:
       path: ""
       type: notes
@@ -86,8 +68,6 @@ defaults:
       layout: journal-entry
       content-type: journals
 
-# Allows all pages to be put into `_pages` folder
-# for easier navigation and better SEO.
 collections:
   pages:
     output: true
@@ -99,7 +79,6 @@ collections:
     output: true
     permalink: /journals/:title
 
-# Exclude from processing.
 exclude:
   - ".jekyll-cache"
   - "Gemfile"

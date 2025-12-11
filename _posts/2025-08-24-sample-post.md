@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Sample Post: Theme Features Overview
+title: "Sample Post: Theme Features Overview"
 description: A brief example post showcasing features and content formatting.
 categories: [examples]
 tags: [jekyll, theme, example]
