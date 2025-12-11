@@ -5,8 +5,8 @@ email: lamhoang20212@gmail.com
 description: >-
   Góc nhỏ ghi lại những bước đi đầu tiên của mình trong thế giới Pentest. 
   Viết chủ yếu để tự học, ghi nhớ và chia sẻ lại những kiến thức nhập môn mà mình tìm hiểu được.
-baseurl: "https://hoangg2022.github.io"
-url: "" 
+baseurl: ""
+url: "https://hoangg2022.github.io" 
 repository: hoangg2022
 twitter: 
 github: hoangg2022
