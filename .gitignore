@@ -6,4 +6,6 @@ _site/
 .DS_Store
 /.bundle/
 /*.gem
-/theme/*.gem
+/theme/*.gemvendor/bundle/
+.bundle/
+_site/
